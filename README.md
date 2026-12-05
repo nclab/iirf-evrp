@@ -82,4 +82,4 @@ Each file follows this structure:
 
 Please cite
 
-> Lin, T.-H., & Chen, Y.-p. (2026). Solving Electric Vehicle Routing by Iterative Instance Refinement Framework. In <i>Proceedings of 2026 IEEE Congress on Evolutionary Computation (CEC 2026)</i>.
+> Lin, T.-H., & Chen, Y.-p. (2026). Solving Electric Vehicle Routing by Iterative Instance Refinement Framework. In <i>Proceedings of 2026 IEEE Congress on Evolutionary Computation (CEC 2026)</i>. doi: [10.1109/CEC69861.2026.11727109](http://dx.doi.org/10.1109/CEC69861.2026.11727109).
